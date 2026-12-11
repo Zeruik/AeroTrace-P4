@@ -2,6 +2,8 @@
 
 微雪 ESP32-P4-WIFI6-Touch-LCD-7B 七寸触屏上的粒子风洞。作者 Hu Xin（zeruik@qq.com）。当前版本 1.1.0。
 
+**English:** AeroTrace P4 is an interactive wind-tunnel demonstration for the Waveshare ESP32-P4-WIFI6-Touch-LCD-7B. Adjust a simulated vehicle’s yaw, fan speed and smoke source, then inspect the flow from several viewpoints. It illustrates airflow concepts; it does not measure a physical wind tunnel or replace CFD validation. [Firmware and release notes](https://github.com/Zeruik/AeroTrace-P4/releases/latest)
+
 ## 在屏上使用
 
 - **控制台** 支持车身偏航、回零、双风扇和左侧发烟。双风扇共用 10%–100% 风速滑杆。转速、粒子移动和烟流输运随风速变化，开关保留独立控制。车身、风扇、烟流均为交互模拟。
